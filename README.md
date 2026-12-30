@@ -60,7 +60,7 @@ Frontend & mobile engineer based in Lagos, Nigeria. I build fast, reliable web a
 ---
 
 <div align="center">
-  <a href="https://www.buymeacoffee.com/steve_ade1407"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" alt="Buy Me A Coffee" /></a>
+  <a href="https://www.buymeacoffee.com/steevendeniji"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" alt="Buy Me A Coffee" /></a>
   <br /><br />
   <img src="https://komarev.com/ghpvc/?username=Praizee" alt="Profile views" />
 </div>
